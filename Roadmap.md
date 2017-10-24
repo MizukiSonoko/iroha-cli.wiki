@@ -1,6 +1,9 @@
 ## Roadmap  
-  
-- v1.0 (10/25 JST)
+- v0.7
+Make commands and send protobuf to Other grpc server
+- v0.8   
+Can load config using `--config` option
+- v1.0
 Can connect iroha
 - v1.1
 Can stack command
