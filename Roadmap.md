@@ -1,13 +1,13 @@
 ## Roadmap  
-- v0.7
+- v0.7  
 Make commands and send protobuf to Other grpc server
 - v0.8   
 Can load config using `--config` option
-- v1.0
+- v1.0  
 Can connect iroha
-- v1.1
+- v1.1  
 Can stack command
-- v1.2
+- v1.2  
 Can export and import commands
 
 
