@@ -10,4 +10,3 @@ Generally iroha-ya-cli has two parts.
 
 In addition, supports this
 - generate keypair
-
